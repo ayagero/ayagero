@@ -39,7 +39,7 @@ A Windows desktop application designed to automate repetitive student result ret
 I'm interested in technology, education, automation and opportunities to collaborate on meaningful projects.
 
 - GitHub: [@ayagero](https://github.com/ayagero)
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: (https://linkedin.com/ln/AbdussalamGero)
 
 ---
 
